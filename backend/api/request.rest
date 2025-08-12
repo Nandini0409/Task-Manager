@@ -1,0 +1,29 @@
+POST http://localhost:5050/signup
+Content-Type: application/json
+
+{
+  "name" : "rita",
+  "email" : "rita@rita.com",
+  "password" : "ritarita"
+}
+
+###
+POST http://localhost:5050/signup
+Content-Type: application/json
+
+{
+  "name" : "renu",
+  "email" : "renu@gmail.com",
+  "password" : "renurenu"
+}
+
+
+###
+POST http://localhost:5050/login
+Content-Type: application/json
+
+{
+  "email" : "renu@gmail.com",
+  "password" : "renurenu"
+}
+
